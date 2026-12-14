@@ -14,7 +14,3 @@ Every change — code, config, docs, CI — lands via a pull request off `main`:
 
 - Branches: `<type>/<kebab-description>` (`feat/`, `fix/`, `chore/`, `docs/`, `refactor/`).
 - Commits: conventional commits (`<type>(<scope>): <subject>` or `<type>: <subject>`). Reference issues in the body (`Closes #<n>` or `Refs: CitePulse-io/boltlane#<n>`).
-
-## GitHub Identity
-
-Use `citepulse-barret <barret@citepulse.io>` for all commits, pushes, and `gh` operations on `CitePulse-io/boltlane`.
