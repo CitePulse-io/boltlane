@@ -1,17 +1,13 @@
 # AGENTS.md
 
-Boltlane — open-source, self-hostable residential-IP proxy network. Go Device agents (Windows/Linux/macOS/Raspberry Pi; mobile later), a coordinating Server, and Bitcoin Lightning payouts. See `GLOSSARY.md` for domain glossary.
+Boltlane (`CitePulse-io/boltlane`) — open-source, self-hostable residential-IP proxy network (Go Device agents, coordinating Server, Bitcoin Lightning payouts).
 
-## Workflow
+## Always-Apply Rules
 
-**Never commit directly to `main`** — branch, push, open a PR. Commit as `citepulse-barret <barret@citepulse.io>` (see the CitePulse commit-identity policy).
+- **Domain language:** Follow `GLOSSARY.md` when naming concepts.
+- **Branch & PR workflow:** Branch off `main` (`<type>/<kebab-description>`), push, open a PR, and squash-merge once tests and CI pass.
 
-## Agent skills
+## References (Read When Relevant)
 
-### Issue tracker
-
-Issues live in GitHub at `CitePulse-io/boltlane`, accessed via the `gh` CLI. See `docs/agents/issue-tracker.md`.
-
-### Triage labels
-
-Five canonical labels (`needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`) — defaults, no remapping. See `docs/agents/triage-labels.md`.
+- **Branching, PRs, auto-merge, GitHub identity:** [docs/agents/workflow.md](docs/agents/workflow.md)
+- **Issue tracker (`gh` CLI) & triage labels:** [docs/agents/issue-tracker.md](docs/agents/issue-tracker.md), [docs/agents/triage-labels.md](docs/agents/triage-labels.md)
